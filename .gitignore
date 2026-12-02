@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*_state.json
+*_raw/
+output/
+Desktop/
+*.har
+*.zip
+*.pdf
