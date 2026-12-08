@@ -85,14 +85,25 @@ H07-hotel-xiaohongshu-content-pack/     <- 仓库
 
 **Oriental Horizon Hospitality（东方地平线酒店管理）** 帮助酒店和经营者在中国、东南亚及更远的地方把生意做好。创始人有希尔顿、洲际、雅高、凯悦 13 年收益管理经验，曾任新加坡五星酒店收益总监。
 
+**我们做什么**
+
+- **咨询**：为单体酒店和品牌酒店做生意诊断、定价和渠道
+- **陪跑**：和老板、团队一起做，直到改动真正见效
+- **培训**：面向酒店业所有人（老板、酒店团队、学生）的实用培训，包括怎么在日常工作里用 AI
+- **开源**：给酒店用的免费 AI skill，任何人都可以用、可以改
+
+**经营成绩**：我们的公司接手过一家三线城市的四星酒店，一年亏损约 180 万元，次年盈利约 200 万元。创始人还经营过一家海边民宿，连续五年是当地市场第一。
+
+**免费咨询：告诉我们你的情况，我们会如实告诉你能不能帮上忙。**
+
 - LinkedIn: https://www.linkedin.com/in/ludan-zhang54/
+- X: https://x.com/HotelAI_Ludan
+- 公司网站: https://orientalhorizon.com.cn
 - GitHub: https://github.com/ludanzhang54
 - 微信: Oriental_Horizon
 - WhatsApp: +65 86796635
 - 邮箱: ludanzhang54@gmail.com
-- YouTube: https://www.youtube.com/@TheHotelBusiness
-- 英文播客: *The Hotel Business* - https://rss.com/podcasts/the-hotel-business/
-- 中文播客: *张小姐看酒店生意* — 在小宇宙、Apple Podcasts、喜马拉雅、YouTube 搜索
+- 播客：到各平台搜索《张小姐看酒店生意》
 
 ## 署名与许可
 

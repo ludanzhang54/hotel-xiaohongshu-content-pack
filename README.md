@@ -92,6 +92,17 @@ Pull requests are welcome: better compliance checks, cross-platform font handlin
 
 **Oriental Horizon Hospitality** helps hotels and the people who run them do better business, in China, Southeast Asia and beyond. The founder has 13 years in hotel revenue management with Hilton, IHG, Accor and Hyatt, and was Director of Revenue at a five-star hotel in Singapore.
 
+**What we do**
+
+- **Consulting**: business diagnosis, pricing and distribution for independent and branded hotels
+- **Hands-on coaching**: we work alongside owners and teams until the changes actually work
+- **Training**: practical training open to anyone in hospitality, from owners and hotel teams to students, including how to use AI in daily work
+- **Open source**: free AI skills for hotels, open for anyone to use and adapt
+
+**Operating track record**: our company took over a four-star hotel in a tier-3 Chinese city and turned an annual loss of about RMB 1.8M into a profit of about RMB 2M the following year. The founder also ran a seaside guesthouse that was the market leader in its local market for five consecutive years.
+
+**Free consultation: tell us your situation and we will tell you honestly whether we can help.**
+
 - LinkedIn: https://www.linkedin.com/in/ludan-zhang54/
 - X: https://x.com/HotelAI_Ludan
 - Company website: https://orientalhorizon.com.cn
@@ -99,9 +110,7 @@ Pull requests are welcome: better compliance checks, cross-platform font handlin
 - WeChat: Oriental_Horizon
 - WhatsApp: +65 86796635
 - Email: ludanzhang54@gmail.com
-- YouTube: https://www.youtube.com/@TheHotelBusiness
-- Podcast, English: *The Hotel Business* - https://rss.com/podcasts/the-hotel-business/
-- Podcast, Chinese: *张小姐看酒店生意* - search on Xiaoyuzhou, Apple Podcasts, Ximalaya or YouTube
+- Podcast: search 《张小姐看酒店生意》 on each platform
 
 ## Credit and licence
 
