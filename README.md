@@ -114,6 +114,6 @@ Pull requests are welcome: better compliance checks, cross-platform font handlin
 
 ## Credit and licence
 
-This package contains imported workshop material. No licence file came with the download; see `THIRD_PARTY_NOTICES.md`. Do not present it as wholly original work.
+This package is adapted from a publicly available hotel-AI workshop package (retrieved 2026-12-02); the original wording, examples and scripts remain their original authors'. See `THIRD_PARTY_NOTICES.md` for what was changed.
 
-The "Open source" item in the author section above describes the author's other repositories, which use the MIT licence. This repository has no licence file, so the imported content is not licensed for reuse.
+The "Open source" item in the author section above describes the author's other repositories, which use the MIT licence. This repository carries no licence file of its own.

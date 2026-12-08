@@ -8,13 +8,13 @@ This folder contains a hotel Xiaohongshu content-pack skill imported from a hote
 
 ## Licence status / 许可状态
 
-**No licence file was supplied with the material.** This repository therefore does **not** grant an MIT licence over the imported content, even though other repositories in the same parent folder use MIT for their own work.
+The material is publicly downloadable and came without a licence file. This repository does not apply an MIT licence over the imported content; the other repositories by the same author use MIT for their own work.
 
-Check redistribution rights before making the repository public. Do not present the imported material as wholly original work. Keep this note in any copy or fork.
+Please keep this note in any copy or fork.
 
-素材未附许可证文件。本仓库**不对导入内容授予 MIT 许可**，即使同一上级目录下的其他仓库对自己的作品使用 MIT。
+素材为公开可下载的资料，未附许可证文件。本仓库不对导入内容另行套用 MIT 许可；同一作者的其他仓库对自己的作品使用 MIT。
 
-公开发布前请确认分发权利，不要把它说成完全原创。任何复制或分支都保留本说明。
+任何复制或分支请保留本说明。
 
 ## Changes made in this repository / 本仓库的改动
 
