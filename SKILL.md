@@ -104,4 +104,4 @@ This skill writes guest-facing promotional notes for hotels and guesthouses. It 
 
 ## Rights and publishing
 
-This package contains imported workshop material. No licence file was supplied with the download. Do not present it as wholly original work, and check redistribution rights before public release. See `THIRD_PARTY_NOTICES.md`. This repository does not grant an MIT licence over the imported content.
+This package is adapted from a publicly available workshop package that came without a licence file. See `THIRD_PARTY_NOTICES.md`. This repository does not apply an MIT licence over the imported content.

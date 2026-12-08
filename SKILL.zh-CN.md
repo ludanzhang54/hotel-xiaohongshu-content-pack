@@ -95,4 +95,4 @@ python3 scripts/save_pack.py \
 ## 范围与归属
 本 Skill 写的是面向客人的酒店/民宿种草笔记，不写收益管理分析、播客稿或短视频稿。账号定位、选题和数据复盘用 `xiaohongshu-content-ops`，两者互补。
 
-本包含导入的工作坊素材，下载包里没有许可证文件。不要把它说成完全原创；公开发布前先确认分发权利，见 `THIRD_PARTY_NOTICES.md`。
+本包改编自公开可下载的工作坊资料包，原包没有许可证文件，见 `THIRD_PARTY_NOTICES.md`。本仓库不对导入内容另行套用 MIT 许可。

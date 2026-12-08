@@ -23,5 +23,5 @@ Thank you. This repository is maintained by Oriental Horizon Hospitality. Both l
 2. **No credentials.** Do not collect or store platform logins, cookies or tokens.
 3. **No invented evidence.** Sample room types, prices and reviews must be clearly invented.
 4. **No real hotel data in git.** Do not commit real guest photos, real exports, screenshots of back offices or personal data. `.gitignore` blocks common cases, but check your pull request yourself.
-5. **Keep the rights note.** Any copy or fork must keep `THIRD_PARTY_NOTICES.md`; do not present the imported material as wholly original.
+5. **Keep the rights note.** Any copy or fork should keep `THIRD_PARTY_NOTICES.md`.
 6. **One claim per evidence.** Do not say a platform or font path works unless you tested it; update the status table in `README.md` with what you actually ran.
