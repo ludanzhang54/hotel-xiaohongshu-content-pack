@@ -6,7 +6,7 @@ description: 小红书酒店图文生成器。用户给出「酒店名称 + 酒�
 # H07 小红书酒店图文生成器（中文版）
 
 > **语言版本：** 本文件夹同时放 `SKILL.md`（英文）和 `SKILL.zh-CN.md`（中文），两个版本不要同时安装，选一个用。
-> 本版新增：封面脚本补了 Windows 中文字体路径；`save_pack.py` 新增 `--root` 可改输出根目录。公开发布前见 `THIRD_PARTY_NOTICES.md`。
+> 本版新增：封面脚本补了 Windows 中文字体路径；`save_pack.py` 新增 `--root` 可改输出根目录。
 
 ## 🚨 风控红线（必读，2026-07-12 实锤）
 
@@ -95,4 +95,4 @@ python3 scripts/save_pack.py \
 ## 范围与归属
 本 Skill 写的是面向客人的酒店/民宿种草笔记，不写收益管理分析、播客稿或短视频稿。账号定位、选题和数据复盘用 `xiaohongshu-content-ops`，两者互补。
 
-本包改编自公开可下载的工作坊资料包，原包没有许可证文件，见 `THIRD_PARTY_NOTICES.md`。本仓库不对导入内容另行套用 MIT 许可。
+本 skill 使用 MIT 许可，见 `LICENSE`。

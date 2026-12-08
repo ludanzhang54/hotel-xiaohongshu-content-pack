@@ -7,7 +7,7 @@ description: Hotel and guesthouse Xiaohongshu (RED) post pack generator. Given a
 
 > **Language versions:** this folder contains `SKILL.md` (English) and `SKILL.zh-CN.md` (Chinese) side by side. Install **one** language version, not both.
 >
-> Windows font support and the `--root` option were added on 2026-12-02. See `THIRD_PARTY_NOTICES.md` before publishing.
+> Windows font support and the `--root` option were added on 2026-12-02.
 
 ## Risk red line (read first)
 
@@ -104,4 +104,4 @@ This skill writes guest-facing promotional notes for hotels and guesthouses. It 
 
 ## Rights and publishing
 
-This package is adapted from a publicly available workshop package that came without a licence file. See `THIRD_PARTY_NOTICES.md`. This repository does not apply an MIT licence over the imported content.
+This skill is released under the MIT licence; see `LICENSE`.

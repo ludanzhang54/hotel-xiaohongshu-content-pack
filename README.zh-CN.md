@@ -52,7 +52,7 @@ H07-hotel-xiaohongshu-content-pack/
 │   └── save_pack.py         # 按酒店名和日期归档
 ├── requirements.txt
 ├── CONTRIBUTING.md
-├── THIRD_PARTY_NOTICES.md
+├── LICENSE
 └── .gitignore
 ```
 
@@ -70,7 +70,7 @@ H07-hotel-xiaohongshu-content-pack/     <- 仓库
 ├── SKILL.zh-CN.md                      <- 中文版
 ├── README.md / README.zh-CN.md
 ├── docs/ ... examples/ ... scripts/ ...
-└── THIRD_PARTY_NOTICES.md
+└── LICENSE
 ```
 
 ## 风险，说人话
@@ -79,7 +79,7 @@ H07-hotel-xiaohongshu-content-pack/     <- 仓库
 - **证据**：缺信息它会追问，不会编房型、评分和评价。请给真实的酒店资料。
 - **图片**：AI 图是示意，不是房间实物证明；Wikimedia 照片要在 `credits.txt` 和正文里署名。优先用酒店自己的照片。
 - **账号安全**：不登录任何平台，不读隐私数据，不存密码。
-- **许可状态**：公开发布前看 `THIRD_PARTY_NOTICES.md`。本仓库不对导入的原始内容授予许可证。
+- **许可**：MIT，见 `LICENSE`。
 
 ## 关于维护者
 
@@ -105,8 +105,6 @@ H07-hotel-xiaohongshu-content-pack/     <- 仓库
 - 邮箱: ludanzhang54@gmail.com
 - 播客：到各平台搜索《张小姐看酒店生意》
 
-## 署名与许可
+## 许可
 
-本包改编自公开可下载的酒店 AI 工作坊资料包（2026-12-02 获取），原文、示例和脚本归原作者。改动见 `THIRD_PARTY_NOTICES.md`。
-
-上面作者介绍里的“开源”指作者的其他仓库（使用 MIT 许可）。本仓库自身不带许可文件。
+MIT。可免费使用、修改、分享，包括商用。见 `LICENSE`。

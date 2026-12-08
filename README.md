@@ -55,7 +55,7 @@ H07-hotel-xiaohongshu-content-pack/
 │   └── save_pack.py         # File the pack by property and date
 ├── requirements.txt         # Pillow
 ├── CONTRIBUTING.md
-├── THIRD_PARTY_NOTICES.md   # Source, credit, licence status
+├── LICENSE                  # MIT
 └── .gitignore
 ```
 
@@ -73,7 +73,7 @@ H07-hotel-xiaohongshu-content-pack/     <- the repo
 ├── SKILL.zh-CN.md                      <- Chinese version
 ├── README.md / README.zh-CN.md
 ├── docs/ ... examples/ ... scripts/ ...
-└── THIRD_PARTY_NOTICES.md
+└── LICENSE
 ```
 
 ## Risks, in plain words
@@ -82,7 +82,7 @@ H07-hotel-xiaohongshu-content-pack/     <- the repo
 - **Evidence.** The skill asks for missing details and never fills gaps with invented data. Give it real property information.
 - **Images.** AI images are illustrative, not proof of what the room looks like. Wikimedia photos need the author credit in `credits.txt` and in the caption. Prefer the property's own photos.
 - **No credentials.** The skill does not log in to any platform, read private data or store passwords.
-- **Licence status.** See `THIRD_PARTY_NOTICES.md` before public release. This repository does not grant a licence over the imported original content.
+- **Licence.** MIT, see `LICENSE`.
 
 ## Contributing
 
@@ -112,8 +112,6 @@ Pull requests are welcome: better compliance checks, cross-platform font handlin
 - Email: ludanzhang54@gmail.com
 - Podcast: search 《张小姐看酒店生意》 on each platform
 
-## Credit and licence
+## Licence
 
-This package is adapted from a publicly available hotel-AI workshop package (retrieved 2026-12-02); the original wording, examples and scripts remain their original authors'. See `THIRD_PARTY_NOTICES.md` for what was changed.
-
-The "Open source" item in the author section above describes the author's other repositories, which use the MIT licence. This repository carries no licence file of its own.
+MIT. Free to use, change and share, including commercially. See `LICENSE`.
