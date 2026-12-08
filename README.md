@@ -93,6 +93,8 @@ Pull requests are welcome: better compliance checks, cross-platform font handlin
 **Oriental Horizon Hospitality** helps hotels and the people who run them do better business, in China, Southeast Asia and beyond. The founder has 13 years in hotel revenue management with Hilton, IHG, Accor and Hyatt, and was Director of Revenue at a five-star hotel in Singapore.
 
 - LinkedIn: https://www.linkedin.com/in/ludan-zhang54/
+- X: https://x.com/HotelAI_Ludan
+- Company website: https://orientalhorizon.com.cn
 - GitHub: https://github.com/ludanzhang54
 - WeChat: Oriental_Horizon
 - WhatsApp: +65 86796635
