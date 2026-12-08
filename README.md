@@ -1,6 +1,6 @@
 # H07 Hotel Xiaohongshu Content Pack
 
-**An open-source skill that turns a hotel or guesthouse brief into a Xiaohongshu (RED) note pack: a compliant post, a cover image, and a filed folder — ready for the user to paste and publish by hand.**
+**A skill that turns a hotel or guesthouse brief into a Xiaohongshu (RED) note pack: a compliant post, a cover image, and a filed folder — ready for the user to paste and publish by hand.**
 
 > ### It never publishes for you
 > It was verified on 2026-07-12 that scripted or scheduled publishing through `xiaohongshu-mcp` `publish_content` triggered an account risk warning. This skill only writes and files content. The last step — pasting into the Xiaohongshu app and tapping Publish — is always yours.
@@ -115,3 +115,5 @@ Pull requests are welcome: better compliance checks, cross-platform font handlin
 ## Credit and licence
 
 This package contains imported workshop material. No licence file came with the download; see `THIRD_PARTY_NOTICES.md`. Do not present it as wholly original work.
+
+The "Open source" item in the author section above describes the author's other repositories, which use the MIT licence. This repository has no licence file, so the imported content is not licensed for reuse.
